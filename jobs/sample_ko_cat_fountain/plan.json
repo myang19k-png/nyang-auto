@@ -1,0 +1,63 @@
+{
+  "job_id": "sample_ko_cat_fountain",
+  "locale": "ko-KR",
+  "product": {
+    "name": "냥냥 초저소음 스테인리스 고양이 정수기",
+    "short_name": "초저소음 스테인리스 냥정수기",
+    "affiliate_url": "https://example.com/coupang/cat-fountain-demo",
+    "program": "coupang",
+    "price_text": "34,900원",
+    "hook_badge": "집사 필수 꿀템",
+    "hub_slug": "cat-fountain",
+    "highlights": [
+      "304 스테인리스 트레이로 턱드름 걱정 끝",
+      "20dB 초저소음 무선 펌프로 밤에도 조용함",
+      "3중 카본 필터로 매일 신선한 물 급수"
+    ]
+  },
+  "audio": {
+    "bpm": 124,
+    "duration_sec": 20.0,
+    "style_prompt": "bright catchy K-pop synth pop, clear Korean female lead vocal, crisp articulation, short-form commercial jingle",
+    "key_root_hz": 261.63
+  },
+  "visual": {
+    "accent_hex": "#FFDE59",
+    "secondary_hex": "#FF66C4",
+    "background_image": "bg.jpg",
+    "cta_text": "프로필 링크에서 바로 확인"
+  },
+  "publish": {
+    "title": "물 안 마시던 고양이도 줄 서서 먹는 초저소음 정수기",
+    "caption": "턱드름 걱정 없는 304 스텐 + 밤에도 안 들리는 20dB 초저소음 냥정수기!",
+    "hashtags": [
+      "고양이정수기",
+      "집사꿀템",
+      "고양이용품",
+      "냥스타그램",
+      "쿠팡추천템"
+    ]
+  },
+  "lyrics": [
+    {
+      "text": "물 안 마시는 우리 냥이 걱정 끝",
+      "start_sec": 0.4,
+      "end_sec": 3.1
+    },
+    {
+      "text": "스텐 트레이로 턱드름까지 싹",
+      "start_sec": 3.2,
+      "end_sec": 6.0
+    },
+    {
+      "text": "밤에도 조용한 초저소음 펌프",
+      "start_sec": 6.1,
+      "end_sec": 8.9
+    },
+    {
+      "text": "프로필 링크에서 지금 바로 확인해!",
+      "start_sec": 9.0,
+      "end_sec": 11.7
+    }
+  ]
+}

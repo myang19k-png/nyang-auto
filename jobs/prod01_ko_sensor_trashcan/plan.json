@@ -1,0 +1,63 @@
+{
+  "job_id": "prod01_ko_sensor_trashcan",
+  "locale": "ko-KR",
+  "product": {
+    "name": "슬림 스마트 모션 자동 센서 휴지통 (12L~15L 밀폐형)",
+    "short_name": "스마트 자동 센서 휴지통",
+    "affiliate_url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8+%EC%9E%90%EB%8F%99+%EC%84%BC%EC%84%9C+%ED%9C%B4%EC%A7%80%ED%86%B5",
+    "program": "coupang",
+    "price_text": "2만 원대 후반",
+    "hook_badge": "자취방 삶의 질 떡상템",
+    "hub_slug": "sensor-trashcan",
+    "highlights": [
+      "요리 중 손 안 대고 가까이만 가도 스르륵 자동 오픈 모션 센서",
+      "자동 밀폐 뚜껑으로 원룸 주방·욕실 냄새를 깔끔하게 차단",
+      "어느 인테리어에도 찰떡인 슬림 화이트 미니멀 디자인"
+    ]
+  },
+  "audio": {
+    "bpm": 120,
+    "duration_sec": 20.0,
+    "style_prompt": "bright trendy K-pop city pop, clear sweet Korean female lead vocal, crisp articulation, upbeat short-form commercial jingle",
+    "key_root_hz": 261.63
+  },
+  "visual": {
+    "accent_hex": "#34D399",
+    "secondary_hex": "#FBBF24",
+    "background_image": "bg.jpg",
+    "cta_text": "프로필 링크에서 바로 확인"
+  },
+  "publish": {
+    "title": "요리하다 손 안 대고 스르륵 열리는 자취방 자동 센서 휴지통",
+    "caption": "손에 뭐 묻었을 때 뚜껑 만질 필요 끝! 가까이만 대면 자동으로 열리고 닫히면 냄새까지 싹 막아주는 자취 꿀템이에요.",
+    "hashtags": [
+      "자취꿀템",
+      "자동센서휴지통",
+      "쿠팡추천템",
+      "원룸인테리어",
+      "살림템"
+    ]
+  },
+  "lyrics": [
+    {
+      "text": "요리하다 손에 묻어 뚜껑 열기 싫을 때",
+      "start_sec": 1.0,
+      "end_sec": 5.2
+    },
+    {
+      "text": "가까이만 대면 스르륵 열리는 센서",
+      "start_sec": 5.5,
+      "end_sec": 9.8
+    },
+    {
+      "text": "닫히면 냄새 싹 막아주는 자취 꿀템",
+      "start_sec": 10.2,
+      "end_sec": 14.5
+    },
+    {
+      "text": "삶의 질 떡상 프로필 링크 확인해!",
+      "start_sec": 14.8,
+      "end_sec": 19.0
+    }
+  ]
+}

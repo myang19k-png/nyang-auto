@@ -1,0 +1,64 @@
+{
+  "job_id": "prod01_en_anker_maggo_qi2",
+  "locale": "en-US",
+  "product": {
+    "name": "Anker MagGo Qi2 3-in-1 Foldable Wireless Charging Station",
+    "short_name": "Anker MagGo Qi2 3-in-1",
+    "affiliate_url": "https://www.amazon.com/s?k=Anker+MagGo+Qi2+3-in-1+Foldable+Charger",
+    "program": "amazon",
+    "price_text": "$85.99 – $109.99",
+    "hook_badge": "VIRAL DESK UPGRADE",
+    "hub_slug": "anker-maggo-qi2",
+    "highlights": [
+      "Qi2 certified 15W fast magnetic charging for iPhone, Watch & AirPods at once",
+      "Folds down to deck-of-cards size for effortless travel and zero cable clutter",
+      "Includes 40W USB-C wall charger + cable right in the box with StandBy mode"
+    ]
+  },
+  "audio": {
+    "bpm": 126,
+    "duration_sec": 18.0,
+    "style_prompt": "upbeat hyper-catchy electro-pop, punchy beat, crisp female vocals, TikTok hook",
+    "key_root_hz": 293.66
+  },
+  "visual": {
+    "accent_hex": "#38BDF8",
+    "secondary_hex": "#F59E0B",
+    "background_image": "bg.jpg",
+    "cta_text": "Tap the link in bio"
+  },
+  "publish": {
+    "title": "Ditch 3 tangled desk cables with this pocket-sized Qi2 3-in-1 charger",
+    "caption": "Folds flat like a deck of cards and fast-charges iPhone, Apple Watch, and AirPods all at once (40W brick included).",
+    "hashtags": [
+      "desksetup",
+      "techfinds",
+      "tiktokmademebuyit",
+      "amazonfinds",
+      "anker",
+      "qi2"
+    ]
+  },
+  "lyrics": [
+    {
+      "text": "Three messy cables on your desk",
+      "start_sec": 0.8,
+      "end_sec": 4.4
+    },
+    {
+      "text": "Fold one tiny magnetic cube",
+      "start_sec": 4.6,
+      "end_sec": 8.4
+    },
+    {
+      "text": "Phone watch earbuds charging fast",
+      "start_sec": 8.8,
+      "end_sec": 12.6
+    },
+    {
+      "text": "Tap the link in bio now",
+      "start_sec": 13.0,
+      "end_sec": 17.0
+    }
+  ]
+}

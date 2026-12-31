@@ -1,0 +1,63 @@
+{
+  "job_id": "sample_en_desk_lamp",
+  "locale": "en-US",
+  "product": {
+    "name": "HaloBar LED Monitor Light Bar",
+    "short_name": "HaloBar Monitor Light",
+    "affiliate_url": "https://example.com/affiliate/halobar-demo",
+    "program": "later",
+    "price_text": "$39",
+    "hook_badge": "DESK UPGRADE FIND",
+    "hub_slug": "halobar-light",
+    "highlights": [
+      "Zero screen glare asymmetric optics",
+      "Auto-dimming ambient light sensor",
+      "USB-C powered, clips onto any monitor in 3 seconds"
+    ]
+  },
+  "audio": {
+    "bpm": 126,
+    "duration_sec": 18.0,
+    "style_prompt": "upbeat hyper-catchy electro-pop, punchy beat, crisp female vocals, TikTok hook",
+    "key_root_hz": 293.66
+  },
+  "visual": {
+    "accent_hex": "#FFE600",
+    "secondary_hex": "#00F5D4",
+    "background_image": "bg.jpg",
+    "cta_text": "Check out the link in bio"
+  },
+  "publish": {
+    "title": "Stop ruining your eyes at 2AM with harsh desk lamps",
+    "caption": "Zero glare, instant cozy desk glow. The monitor light bar everyone keeps asking about.",
+    "hashtags": [
+      "desksetup",
+      "techfinds",
+      "wfh",
+      "amazonfinds",
+      "gadgets"
+    ]
+  },
+  "lyrics": [
+    {
+      "text": "Late night glow, zero glare on my screen",
+      "start_sec": 0.4,
+      "end_sec": 3.1
+    },
+    {
+      "text": "Clip it on top, cleanest desk you've seen",
+      "start_sec": 3.2,
+      "end_sec": 6.0
+    },
+    {
+      "text": "Auto-dim magic while the night stays bright",
+      "start_sec": 6.1,
+      "end_sec": 8.9
+    },
+    {
+      "text": "Tap the bio link for the HaloBar light!",
+      "start_sec": 9.0,
+      "end_sec": 11.7
+    }
+  ]
+}
