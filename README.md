@@ -27,7 +27,9 @@ PYTHONPATH=src python3 -m nyang_auto validate jobs/sample_ko_cat_fountain/plan.j
 PYTHONPATH=src python3 -m nyang_auto produce jobs/sample_en_desk_lamp/plan.json --seed 2027
 PYTHONPATH=src python3 -m nyang_auto produce jobs/sample_ko_cat_fountain/plan.json --seed 2027
 
-# 3. 일괄 배치 처리 + 무료 바이오 링크 허브 자동 빌드
+# 3. 실전 상품큐 자동화 + 일괄 배치 처리 + 무료 바이오 링크 허브 자동 빌드
+PYTHONPATH=src python3 -m nyang_auto inbox-status jobs/affiliate_inbox.csv
+PYTHONPATH=src python3 -m nyang_auto inbox-stage jobs/affiliate_inbox.csv --limit 2
 ./scripts/run_batch.sh jobs --skip-existing --max-retries 1
 ./scripts/run_batch.sh jobs --locale ko-KR --limit 3
 ./scripts/deploy_hub.sh build        # site/ 빌드만

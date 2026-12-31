@@ -10,6 +10,7 @@ from pathlib import Path
 
 from nyang_auto.align_lyrics import align_plan_lyrics, detect_alignment_warnings
 from nyang_auto.batch import run_batch
+from nyang_auto.cli_inbox import register_inbox_subcommands
 from nyang_auto.cli_youtube import register_youtube_subcommands
 from nyang_auto.hub_builder import build_bio_hub
 from nyang_auto.music_acestep import generate_acestep_track
@@ -316,6 +317,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_hub.add_argument("--subtitle", default="Products featured in our short-form music videos")
     p_hub.set_defaults(func=_cmd_build_hub)
 
+    register_inbox_subcommands(sub)
     register_youtube_subcommands(sub)
     return parser
 
